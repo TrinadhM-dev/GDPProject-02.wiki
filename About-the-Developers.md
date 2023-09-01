@@ -43,6 +43,7 @@ Team Members are <br>
 
 
 6.Praveen Kumar Chidipothu <br>
+My Github Link:https://github.com/chidipothupraveenkumar <br>
 •	Strengths:  I am well versed in  playing with data .I attended workshops for oracle courses.<br>
 •	Areas of improvement: what topics do you feel least comfortable with? I am least comfortable in mobile app development side, with the course in 
         this fall semester, I hope that I learn something new that’ll be helpful for me.<br>
