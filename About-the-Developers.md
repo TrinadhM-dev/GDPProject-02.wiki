@@ -7,7 +7,8 @@ Team Members are <br>
     •	Areas of interest: I am interested in learning Data Science and Analytics, and Artificial intelligence. <br>
     •	External experience and skills (languages or frameworks not taught at Northwest, etc.): I worked as an intern in Wipro for 3 months and developed an Electronic Voting Machine project using java Eclipse. And completed courses in python programing language and Machine Learning, participated in virtual learning Experience in The Forage. <br>
 
-2.Trinadh Machanavazzala <br>
+2.Trinadh Machanavazzala <br> 
+My Github: https://github.com/TrinadhM-dev <br>
 •	Strengths: My Strengths are inclined towards web development, and I was certified in JavaScript, Angular with NGRX.<br>
 •	Areas of improvement: I felt the least comfortable in PHP and Express Middleware.<br>
 •	Areas of interest: My interest is in Block Chain  i.e., open ledger immutable technology. <br>
