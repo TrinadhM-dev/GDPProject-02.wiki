@@ -13,6 +13,11 @@ Team Members are <br>
 •	External experience and skills (languages or frameworks not taught at Northwest, etc.): Worked for 2 Years at Cognizant Technology Solutions deals with UI/UX user stories based on wireframes & skills I expertise while working are on HTML,CSS, Bootstrap , Accessibility on NVDA, JavaScript , Typescript and MEAN stack development.<br>
 
 3.Manasa Akula <br>
+•	Strengths: I am good at programming skills like Java, CPP, HTML and Databases, Problem Solving skills <br>
+•	Areas of improvement: what topics do you feel least comfortable with? I think that I still need to get better at "Computer networks." <br>
+•	Areas of interest: I have an interest in learning Edge computing and Kubernetes. <br>
+•	External experience and skills (languages or frameworks not taught at Northwest, etc.): I have worked for 2 years at Infosys, I have gained plenty of knowledge in BPM tools like Appian, Celonis, ARIS.I have worked for PEGA tool and Java project.<br>
+
 4.Mahesh kollipara <br>
 5.Teja Reddy Dasari <br>
 6.Praveen Kumar Chidipothu <br>
