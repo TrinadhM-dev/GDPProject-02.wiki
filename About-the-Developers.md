@@ -7,6 +7,11 @@ Team Members are <br>
     •	External experience and skills (languages or frameworks not taught at Northwest, etc.): I worked as an intern in Wipro for 3 months and developed an Electronic Voting Machine project using java Eclipse. And completed courses in python programing language and Machine Learning, participated in virtual learning Experience in The Forage. <br>
 
 2.Trinadh Machanavazzala <br>
+•	Strengths: My Strengths are inclined towards web development, and I was certified in JavaScript, Angular with NGRX.<br>
+•	Areas of improvement: I felt the least comfortable in PHP and Express Middleware.<br>
+•	Areas of interest: My interest is in Block Chain  i.e., open ledger immutable technology. <br>
+•	External experience and skills (languages or frameworks not taught at Northwest, etc.): Worked for 2 Years at Cognizant Technology Solutions deals with UI/UX user stories based on wireframes & skills I expertise while working are on HTML,CSS, Bootstrap , Accessibility on NVDA, JavaScript , Typescript and MEAN stack development.<br>
+
 3.Manasa Akula <br>
 4.Mahesh kollipara <br>
 5.Teja Reddy Dasari <br>
