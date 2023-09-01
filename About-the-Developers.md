@@ -20,4 +20,10 @@ Team Members are <br>
 
 4.Mahesh kollipara <br>
 5.Teja Reddy Dasari <br>
+•	Strengths:  I am good at Databases, Html, and Oops courses.<br>
+•	Areas of improvement: what topics do you feel least comfortable with?  I am least comfortable with Algorithms and complex  data structures.<br>
+•	Areas of interest: I am interested in Web Development (React, Angular js, Node js), and new technologies like Quantum computing.,br>
+•	External experience and skills (languages or frameworks not taught at Northwest, etc.): I have worked as a QA engineer for two years. JMeter, Postman , Alm are the tools used to test the software quality.<br>
+
+
 6.Praveen Kumar Chidipothu <br>
