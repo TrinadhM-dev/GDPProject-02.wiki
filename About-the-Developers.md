@@ -22,7 +22,7 @@ Team Members are <br>
 •	Strengths:  Adept at algorithmic thinking and problem-solving.<br>
 •	Areas of improvement: what topics do you feel least comfortable with? Interested in enhancing skills in Web Development and UI/UX Design.<br>
 •	Areas of interest: Keen to learn about cloud-native technologies and modern web frameworks.<br>
-•	External experience and skills (languages or frameworks not taught at Northwest, etc.): worked for 2 years at cognizant, learned some technologies there. Worked on projects and learned some courses while  working there.<br>
+•	External experience and skills (languages or frameworks not taught at Northwest, etc.): worked for 6 Months at cognizant, learned some technologies there. Worked on projects and learned some courses while  working there.<br>
 
 5.Teja Reddy Dasari <br>
 •	Strengths:  I am good at Databases, Html, and Oops courses.<br>
