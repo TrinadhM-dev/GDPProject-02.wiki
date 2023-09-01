@@ -12,6 +12,7 @@ My Github Useename : Hemanth-Kagitha <br>
 
 2.Trinadh Machanavazzala <br> 
   My Github Link: https://github.com/TrinadhM-dev <br>
+  My Github UserName : TrinadhM-dev <br>
 •	Strengths: My Strengths are inclined towards web development, and I was certified in JavaScript, Angular with NGRX.<br>
 •	Areas of improvement: I felt the least comfortable in PHP and Express Middleware.<br>
 •	Areas of interest: My interest is in Block Chain  i.e., open ledger immutable technology. <br>
