@@ -40,8 +40,8 @@ My Github Username : s560998 <br>
         technologies there. Worked on projects and learned some courses while  working there.<br>
 
 5.Teja Reddy Dasari <br>
-My GitHub Link: https://github.com/DasariTejaReddy
-My Username: Dasari Teja Reddy
+My GitHub Link: https://github.com/DasariTejaReddy <br>
+My Username: [Dasari Teja Reddy](https://github.com/DasariTejaReddy) <br>
 •	Strengths:  I am good at Databases, Html, and Oops courses.<br>
 •	Areas of improvement: what topics do you feel least comfortable with?  I am least comfortable with Algorithms and complex  data structures.<br>
 •	Areas of interest: I am interested in Web Development (React, Angular js, Node js), and new technologies like Quantum computing.<br>
