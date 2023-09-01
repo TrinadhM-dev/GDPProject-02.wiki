@@ -32,3 +32,7 @@ Team Members are <br>
 
 
 6.Praveen Kumar Chidipothu <br>
+•	Strengths:  I am well versed in  playing with data .I attended workshops for oracle courses.<br>
+•	Areas of improvement: what topics do you feel least comfortable with? I am least comfortable in mobile app development side, with the course in this fall semester, I hope that I learn something new that’ll be helpful for me.<br>
+•	Areas of interest: I have a particular interest in java and want to be a java developer.<br>
+•	External experience and skills (languages or frameworks not taught at Northwest, etc.):  In my college days, I worked on projects. That experience will be helpful for me in doing this project. Languages like Frontend, Database skills that I learned to gain experience for full-stack development.
