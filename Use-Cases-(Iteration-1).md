@@ -1,4 +1,3 @@
-<h4> Use Cases (Iteration 1) </h4>
 <b>What are they trying to accomplish?</b> <br>
 
 - Users want to achieve specific tasks or goals using the chatbot. For example, students want course information, and administrative staff want to automate tasks. <br> <br>
