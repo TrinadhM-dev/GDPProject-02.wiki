@@ -7,3 +7,6 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/Problem-Statement-(Draft-01)
 <br>
 **Click here**! for Functional Requirements List(Iteration 1) <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-1) 
+**Click here**! for Project Charter (Iteration 1) <br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Project-Charter-(Iteration-1)
+
