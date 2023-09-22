@@ -10,5 +10,5 @@
 - The chatbot needs to understand and process the user's input effectively. It should employ Natural Language Processing (NLP) techniques to analyze the questions or statements entered by users. This involves tasks such as text parsing, sentiment analysis, and intent recognition.
 - Once the chatbot comprehends the user's intent, it should take appropriate actions. For instance, if a student asks about course schedules, the chatbot should retrieve up-to-date information from relevant sources and provide a detailed response. <br> <br>
 <b>What is the user expecting the output to be?</b> <br>
-- Users expect the chatbot to provide clear and informative responses. For students, this means receiving accurate information about courses, deadlines, and other relevant details. They anticipate prompt and helpful answers to their questions.
+- Users expect the chatbot to provide clear and informative responses. For students, this means receiving accurate information about courses, deadlines, and other relevant details. They anticipate prompt and helpful answers to their questions. <br>
 ![alt text]()
