@@ -6,8 +6,7 @@
 <h4> Motivation for solving the problem</h4>
  By implementing efficient communication methods through a chatbot, we can provide quicker responses to students, reduce administrative workload, and enhance overall customer satisfaction.
 
-<h4> Functional Requirements </h4>
-https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-1)
-
+<h4> Functional Requirements </h4> 
+<https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-1)>
 
 
