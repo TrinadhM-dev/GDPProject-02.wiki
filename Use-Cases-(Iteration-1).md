@@ -11,6 +11,7 @@
 <b>What is the user expecting the output to be?</b> <br>
 - Users expect the chatbot to provide clear and informative responses. For students, this means receiving accurate information about courses, deadlines, and other relevant details. They anticipate prompt and helpful answers to their questions. <br>
 <br>
-## Current Student Use Case:- <br>
-![Use Case1](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/useCases.jpg?raw=true) <br>
+Current Student Use Case:-
+
+![Use Case1](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/useCases.jpg?raw=true) 
 ![Use Case2](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/useCase2.jpeg?raw=true)
