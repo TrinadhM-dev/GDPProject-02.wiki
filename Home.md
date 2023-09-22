@@ -8,5 +8,7 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/Problem-Statement-(Draft-01)
 **Click here**! for Functional Requirements List(Iteration 1) <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-1) <br>
 **Click here**! for Project Charter (Iteration 1) <br>
-https://github.com/TrinadhM-dev/GDPProject-02/wiki/Project-Charter-(Iteration-1)
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Project-Charter-(Iteration-1) <br>
+**Click here**! for Use Cases (Iteration 1) <br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Use-Cases-(Iteration-1)
 
