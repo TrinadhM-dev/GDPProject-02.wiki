@@ -6,3 +6,5 @@
 * The chatbot should offer a user feedback mechanism for users to report issues or provide input on their training needs. <br>
 * The chatbot's NLU capabilities should be robust, allowing users to interact with the bot using natural language and receive relevant responses. <br>
 * The chatbot should continuously improve its training materials and adapt to changing user needs and feedback. <br>
+* The system must provide clear and user-friendly error messages and gracefully handle unexpected inputs. <br>
+
