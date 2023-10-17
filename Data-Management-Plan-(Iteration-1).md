@@ -17,7 +17,7 @@ click on this [Data.json](https://github.com/TrinadhM-dev/GDPProject-02/blob/mai
     2. ****Performance (Response Time):****<br>
         Data: Efficient data retrieval from intents to ensure a quick response to user queries.
     3. ****User Feedback:****<br>
-        Data: While not directly related, user feedback on chatbot performance and responses can lead to improvements in the intents data.
+        Data: While not directly related, user feedback on chatbot performance and responses can lead to improvements in the intents data.<br>
         Data:We created a seperate [feedback.txt](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/feedback.txt)
 
 
