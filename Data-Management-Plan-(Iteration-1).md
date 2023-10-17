@@ -1,9 +1,6 @@
 ## Data Management Plan
 
-### Data.json
-
-Use this link to view the data.json file <br>
-https://github.com/TrinadhM-dev/GDPProject-02/blob/main/data.json
+click on this [Data.json](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/data.json) to view data file.
 
 1. ****Summary of Data :**** <br><br>
     The "Intents" data is a structured collection of information that is vital for the operation of chatbot. It contains the following fields: <br><br>
