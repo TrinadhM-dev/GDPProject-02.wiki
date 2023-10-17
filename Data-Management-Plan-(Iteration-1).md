@@ -6,8 +6,21 @@ Use this link to view the data.json file <br>
 https://github.com/TrinadhM-dev/GDPProject-02/blob/main/data.json
 
 1. ****Summary of Data :**** <br><br>
-    The "Intents" data is a structured collection of information that is vital for the operation of your chatbot. It contains the following fields: <br>
+    The "Intents" data is a structured collection of information that is vital for the operation of chatbot. It contains the following fields: <br><br>
     * ****Tag (Intent Tag):**** The "tag" field is a unique identifier associated with each intent. This identifier is used to categorize and distinguish different types of user queries or requests. It helps the chatbot understand the user's intention and determine an appropriate response.<br>
     * ****Patterns (User Input Patterns):**** The "patterns" field includes a list of various user input patterns or questions that users might type or say when interacting with the chatbot. These patterns represent the diverse ways in which users can express a particular intent or request. For instance, if the intent is "greeting," the patterns could include variations like "hello," "hi there," "howdy," and more.,br>
-    * ****Responses (Chatbot Responses):**** The "responses" field contains a set of predefined responses that the chatbot should provide when it recognizes a specific intent in the user's input. These responses are crafted to simulate a natural conversation between the user and the chatbot. For example, if the user's input matches the "greeting" intent, the chatbot might respond with "Hello! How can I help you?" or any other relevant greeting.
+    * ****Responses (Chatbot Responses):**** The "responses" field contains a set of predefined responses that the chatbot should provide when it recognizes a specific intent in the user's input. These responses are crafted to simulate a natural conversation between the user and the chatbot. For example, if the user's input matches the "greeting" intent, the chatbot might respond with "Hello! How can I help you?" or any other relevant greeting.<br><br>
+    In essence, the "Intents" data helps the chatbot to understand what users are saying (patterns) and how it should respond (responses) based on the user's intention (tag). This structured data is a crucial part of your chatbot's natural language understanding and conversation management. It serves as a reference guide that enables the chatbot to engage in meaningful dialogues with users.<br><br>
+2. ****Initial Plans to Secure Data :****<br><br>
+    * ****Regular Backup:**** Implemented regular backups of this data to prevent data loss.
+    * ****Access Control:**** Access to this data is restricted to our teammates(authorized users).<br><br>
+3. ****Mapping of Functional Requirements to Data Storage:****<br>
+    1. ****User Training:****<br>
+        Data: The intents data helps in user training by defining how the chatbot should respond to specific user input patterns.
+    2. ****Performance (Response Time):****<br>
+        Data: Efficient data retrieval from intents to ensure a quick response to user queries.
+    3. ****User Feedback:****<br>
+        Data: While not directly related, user feedback on chatbot performance and responses can lead to improvements in the intents data.
+        Data:We created a seperate [feedback.txt](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/feedback.txt)
+
 
