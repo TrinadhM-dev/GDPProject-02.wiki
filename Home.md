@@ -14,4 +14,4 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/Use-Cases-(Iteration-1) <br>
 **Click here**! for List of Proposed Prototypes <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/List-of-Proposed-Prototypes <br>
 **Click here**! for Non-functional Requirements List (Iteration 1) <br>
-https://github.com/TrinadhM-dev/GDPProject-02/wiki/Non-functional-Requirements-List-(Iteration-1)
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Non%E2%80%90functional-Requirements-List
