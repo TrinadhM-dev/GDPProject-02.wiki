@@ -13,7 +13,7 @@ The chatbot must retrieve information from databases, APIs, or external sources 
 <h4> 6. Error Handling </h4>
 The chatbot shall handle errors, exceptions, and unexpected user inputs, providing clear error messages and suggestions. 
 <h3>Functional Requirements List (Iteration 2) </h3>
-* The chatbot must store chat history. <br>
-* The chatbot must store feedback history.<br>
-* The User should ask the questions related to three categories(Prospective, Current, Alumni) of students.
+The chatbot must store chat history. <br>
+The chatbot must store feedback history.<br>
+The User should ask the questions related to three categories(Prospective, Current, Alumni) of students.
 
