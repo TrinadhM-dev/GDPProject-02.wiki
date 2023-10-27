@@ -17,3 +17,5 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/List-of-Proposed-Prototypes <
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Non%E2%80%90functional-Requirements-List <br>
 **Click here**! for Data Management Plan (Iteration-1)<br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Data-Management-Plan-(Iteration-1)<br>
+**Click here**! for Functional Requirements List(Iteration-2)<br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-2)<br>
