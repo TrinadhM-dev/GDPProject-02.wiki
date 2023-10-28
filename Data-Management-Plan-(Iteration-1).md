@@ -2,7 +2,7 @@
 
 click on this [Data.json](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/data.json) to view data file.
 
-1. ****Summary of Data :**** <br><br>
+1. **Summary of Data :** <br><br>
     The "Intents" data is a structured collection of information that is vital for the operation of chatbot. It contains the following fields: <br><br>
     * ****Tag (Intent Tag):**** The "tag" field is a unique identifier associated with each intent. This identifier is used to categorize and distinguish different types of user queries or requests. It helps the chatbot understand the user's intention and determine an appropriate response.<br>
     * ****Patterns (User Input Patterns):**** The "patterns" field includes a list of various user input patterns or questions that users might type or say when interacting with the chatbot. These patterns represent the diverse ways in which users can express a particular intent or request. For instance, if the intent is "greeting," the patterns could include variations like "hello," "hi there," "howdy," and more.,br>
