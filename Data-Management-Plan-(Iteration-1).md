@@ -25,3 +25,13 @@ click on this [Data.json](https://github.com/TrinadhM-dev/GDPProject-02/blob/mai
          Data: User feedback can contribute to refining the intents and responses, aiding in the chatbot's continuous improvement.
 
 
+## Data Management Plan (Iteration 2)
+1. <b>Data Summary: </b>
+The "Intents" dataset has been expanded to accommodate more dynamic interactions and to enhance the chatbot's capacity for personalized user experiences. It now includes the following fields:<br>
+•	Entities (User-specific Data): This recognizes and stores specific pieces of data from user inputs, such as names, dates, or product names, to provide tailored responses.<br>
+•	Fallback Patterns: An added set of patterns when the bot doesn't recognize the user's input, ensuring that the user is always directed towards a helpful outcome.<br>
+2. <b>Mapping of Extended Functional Requirements to Data Storage:</b><br>
+•	Handling Unknown Queries: Fallback responses are utilized when the chatbot encounters unrecognized inputs, ensuring users aren't left without guidance.<br>
+•	Adaptive Learning: Feedback from users can be used to regularly update and refine the intents, patterns, and responses, allowing the chatbot to learn and adapt over time.<br>
+3.<b> Data Handling and Privacy Enhancements:</b><br>
+•	User Consent Management: Before storing any user-specific data, the chatbot ensures that explicit consent is obtained from the user. It also provides options to withdraw consent and request data deletion.
