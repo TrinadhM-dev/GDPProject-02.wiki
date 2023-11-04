@@ -1,4 +1,4 @@
-<b>Problem Statement (Draft 1):</b>
+## Problem Statement (Draft 1):
 
 In our recent discussions with the client, it became evident that the existing communication methods on the course websites are not meeting the desired standards. Several challenges have been identified:
 
@@ -10,7 +10,7 @@ In our recent discussions with the client, it became evident that the existing c
 
 * <b>Lack of Personalization</b>: The website does not offer tailored information based on individual student needs, forcing them to sift through generic content to find what they require.
 
-<b>Problem Statement (Draft 2):</b>
+## Problem Statement (Draft 2):
 
 * <b>Inconsistent Updates</b>: Irregular updates on important announcements or course changes leave students uninformed and can affect their academic planning.
 
