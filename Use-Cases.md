@@ -1,3 +1,5 @@
+<h2>Use Cases (Iteration 1)</h2>
+
 <b>What are they trying to accomplish?</b> <br>
 
 - Users want to achieve specific tasks or goals using the chatbot. For example, students want course information, and administrative staff want to automate tasks. <br> <br>
@@ -14,3 +16,6 @@
 
 ![Use Case1](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/Updated_UseCase.PNG?raw=true) 
 ![Use Case2](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/CurrentStudent_Usecase.png?raw=true)
+
+
+<h2>Use Cases (Iteration 2)</h2>
