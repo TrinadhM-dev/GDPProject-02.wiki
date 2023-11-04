@@ -19,3 +19,5 @@
 
 
 <h2>Use Cases (Iteration 2)</h2>
+
+![Use Case3](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/Usecase_Iteration02.PNG?raw=true)
