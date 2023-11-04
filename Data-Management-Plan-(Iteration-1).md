@@ -33,5 +33,5 @@ The "Intents" dataset has been expanded to accommodate more dynamic interactions
 2. <b>Mapping of Extended Functional Requirements to Data Storage:</b><br>
 •	Handling Unknown Queries: Fallback responses are utilized when the chatbot encounters unrecognized inputs, ensuring users aren't left without guidance.<br>
 •	Adaptive Learning: Feedback from users can be used to regularly update and refine the intents, patterns, and responses, allowing the chatbot to learn and adapt over time.<br>
-3.<b> Data Handling and Privacy Enhancements:</b><br>
-•	User Consent Management: Before storing any user-specific data, the chatbot ensures that explicit consent is obtained from the user. It also provides options to withdraw consent and request data deletion.
+3. <b> Data Handling and Privacy Enhancements:</b><br>
+•   User Consent Management: Before storing any user-specific data, the chatbot ensures that explicit consent is obtained from the user. It also provides options to withdraw consent and request data deletion.
