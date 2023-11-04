@@ -20,4 +20,11 @@
 
 <h2>Use Cases (Iteration 2)</h2>
 
+<b>User Query Submission</b>: Users initiate the interaction by submitting queries to the chatbot. <br>
+<b>Keyword Extraction</b>: The chatbot extracts keywords, such as nouns and verbs, from the user's query to understand the context. <br>
+<b>Categorization Process</b>: Extracted keywords are used to categorize the query, directing it to the relevant category. <br>
+<b>Targeted Query Processing</b>: Within the chosen category, the chatbot refines the search by identifying questions that align with the keywords, narrowing down potential answers. <br>
+<b>Chatbot Response</b>:The chatbot generates a response based on the keyword analysis, providing the user with an answer closely related to their query.<br> 
+
+
 ![Use Case3](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/Usecase_Iteration02.PNG)
