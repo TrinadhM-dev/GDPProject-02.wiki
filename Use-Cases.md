@@ -20,11 +20,15 @@
 
 <h2>Use Cases (Iteration 2)</h2>
 
-<b>User Query Submission</b>: Users initiate the interaction by submitting queries to the chatbot. <br>
-<b>Keyword Extraction</b>: The chatbot extracts keywords, such as nouns and verbs, from the user's query to understand the context. <br>
-<b>Categorization Process</b>: Extracted keywords are used to categorize the query, directing it to the relevant category. <br>
-<b>Targeted Query Processing</b>: Within the chosen category, the chatbot refines the search by identifying questions that align with the keywords, narrowing down potential answers. <br>
-<b>Chatbot Response</b>:The chatbot generates a response based on the keyword analysis, providing the user with an answer closely related to their query from the data.json file.<br> 
-
+<b>What Users Aim to Achieve</b>: <br>
+Users have specific objectives when interacting with the chatbot. For example, students seek course-related information, while administrative staff intend to streamline and automate various tasks. <br>
+<b>User Inputs to the System</b>: <br>
+Users primarily engage with the chatbot through text-based messages, where they input their questions, concerns, or requests. For instance, students may inquire about course schedules, admission requirements, or other relevant details. <br>
+<b>System's Processing of User Input</b>:  <br>
+The chatbot's role is to effectively process user input. To accomplish this, it leverages Natural Language Processing (NLP) techniques, encompassing tasks like intent recognition. This empowers the chatbot to understand the context and intent behind the users' questions. <br>
+<b>Expected User Output</b>: <br> 
+Users anticipate the chatbot to provide informative, accurate, and timely responses. For students, this translates to receiving precise details about courses, deadlines, and other pertinent information. The chatbot will fetch the related responses from the data.json file. Ultimately, users expect the chatbot to promptly address their inquiries and deliver helpful solutions.  <br>
+<b>Developer's Role</b>: <br>
+Developers enhance the chatbot's capabilities by adding new intents, focusing on common user inquiries, and questions. This continual improvement ensures the chatbot can effectively understand and respond to a broader range of user inputs.
 
 ![Use Case3](https://github.com/TrinadhM-dev/GDPProject-02/blob/main/assets/Usecase_Iteration02.PNG)
