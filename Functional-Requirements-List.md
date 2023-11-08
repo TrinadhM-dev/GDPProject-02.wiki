@@ -14,5 +14,5 @@ The chatbot shall handle errors, exceptions, and unexpected user inputs, providi
 <h3>Functional Requirements List (Iteration 2) </h3>
 1. The chatbot must store chat history. <br>
 2. The chatbot must store feedback history.<br>
-3. The User should ask the questions related to three categories(Prospective, Current, Alumni) of students.
+3. The chatbot should answer the questions related to three categories(Prospective, Current, Alumni) of students.
 
