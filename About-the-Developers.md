@@ -23,7 +23,7 @@ My Github Username : [Hemanth-Kagitha](https://github.com/Hemanth-Kagitha) <br>
 
 3.Manasa Akula <br>
   My Github Link: https://github.com/s560998 <br>
-My Github Username : [s560998](https://github.com/s560998) <br>
+My Github Username : [ManasaAkula](https://github.com/ManasaAkula) <br>
 •	Strengths: I am good at programming skills like Java, CPP, HTML and Databases, Problem Solving skills <br>
 •	Areas of improvement: what topics do you feel least comfortable with? I think that I still need to get better at "Computer networks." <br>
 •	Areas of interest: I have an interest in learning Edge computing and Kubernetes. <br>
