@@ -2,4 +2,4 @@
 * Client asked us to improve the training data for data.json file.
 * Suggested us to develop a feature of saving chatbot history.
 * Also to add a  Feedback button, the input from Feedback can be used to develop the project.
-* Develop a PPT Presentation.
+* Develop a Power Point Presentation.
