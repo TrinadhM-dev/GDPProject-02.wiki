@@ -1,4 +1,4 @@
-**Client Meeting - 1 on Sept 11th 2023** <br>
+**Client Meeting - 1 on Sept 11th 2023** <br> <br>
 We are instructed to do the following things.
  * Develop a pilot project which provides the overview of the project.
 *  Do the research on the project.
