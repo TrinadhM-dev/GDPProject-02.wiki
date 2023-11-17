@@ -1,4 +1,4 @@
-Welcome to the GDPProject-02 wiki! <br>
+Welcome to the GDPProject-01 wiki! <br>
 **Click Here**! for Project Information <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Project-Information <br>
 **Click Here**! for Design <br>
