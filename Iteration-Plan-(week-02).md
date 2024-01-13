@@ -2,7 +2,7 @@
 |--------------|-----------|------------|
 | Hemanth      | Research work on Generative AI Model      | Still on progress        |
 | Trinadh      | Creation of Static Website                |        |
-| Manasa       |                                           | |
+| Manasa       | Working on Production Deployment of chatbot        | |
 | Mahesh       |                                           | |
 | Praveen      |                                           | |
 | Teja         |                                           | |
