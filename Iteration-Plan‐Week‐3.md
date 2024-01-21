@@ -1,5 +1,5 @@
 
-<h4> What tasks from the previous iteration plan did not get completed?  Why did they not get completed? </h4> 
+<h4> What tasks from the previous iteration plan did not get completed?  Why did they not get completed?</h4> 
 The below mentioned are the tasks which are not completed from the previous iteration.<br>
 Research work on Generative AI Model, Working on Production Deployment of chatbot, Using "Heroku" for chatbot deployment, Adding a button on Sample website for accessing chatbot.<br>
 The research work involves multiple components that require thorough examination and clear understanding. <br>
