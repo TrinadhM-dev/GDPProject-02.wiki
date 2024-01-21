@@ -8,6 +8,11 @@ The deployment of the chatbot on Heroku delayed due to configuration complexitie
 The delay in adding a chatbot access button on the sample website due to design iterations, integration challenges ,user experience refinements <br>
 
 
+<h4>Which tasks from the previous iteration plan will you move to this current plan? </h4>
+We are considering moving all tasks that were not completed in the previous plan to the current plan. Those are Research work on Generative AI Model, Working on Production Deployment of chatbot, Using "Heroku" for chatbot deployment, Adding a button on Sample website for accessing chatbot. <br>
+
+<h4>An assignment of tasks to each group member</h4>
+
 | Student                    | Task      |  Verification |
 |----------------------------|-----------|----------------------------------------------|
 | Hemanth Sai Kagitha        | Research work on Generative AI Model         | Including a generative AI model in a chatbot can greatly enhance the user experience.     |
