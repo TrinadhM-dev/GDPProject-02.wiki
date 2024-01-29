@@ -1,7 +1,13 @@
 <h4>What tasks from the previous iteration plan did not get completed?  Why did they not get completed?</h4>
+The below mentioned are the tasks which are not completed from the previous iteration. <br>
+Adding a button on Sample website for accessing chatbot, Working on Production Deployment of chatbot, Converting static web page to dynamic web page with RWD, Implementing/Importing the styling framework.<br>
+The delay in adding a chatbot access button on the sample website due to design iterations, integration challenges ,user experience refinements. <br>
+The production deployment of the chatbot experience delayed due to code complexity, integration challenges factors. <br>
+Technical challenges cause delays in converting a static web page to a dynamic one with Responsive Web Design(RWD). <br>
+Styling framework implementation delays due to compatibility issues, configuration complexities.
 
 <h4>Which tasks from the previous iteration plan will you move to this current plan?</h4>
-
+We are considering moving all tasks that were not completed in the previous plan to the current plan. Those are Working on Adding a button on Sample website for accessing chatbot, Working on Production Deployment of chatbot, Converting static web page to dynamic web page with RWD, Implementing/Importing the styling framework.
 <h4>An assignment of tasks to each group member</h4>
 
 | Student                    | Task      |  Verification |
