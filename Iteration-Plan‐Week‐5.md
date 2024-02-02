@@ -12,7 +12,7 @@ The below mentioned are the tasks which are not completed from the previous iter
 |----------------------------|-----------|----------------------------------------------|
 | Hemanth Sai Kagitha        | Research work on Generative AI Model         | Including a generative AI model in a chatbot can greatly enhance the user experience.     |
 | Trinadh  Machanavazzala    |Converting static web page to dynamic web page with RWD                    |  Improving Designing of the static webpage in an efficient intuitive design via Document Object Model with Responsiveness   |
-| Manasa Akula               | Working on Production Deployment of chatbot        | Chatbot production deployment through testing and monitoring for optimal performance and user satisfaction.   |
+| Manasa Akula               |         |   |
 | Mahesh   Kollipara         | Using "Heroku" for chatbot deployment        | Heroku chatbot deployment by testing, monitoring, and configuring for security, scaling, integration, and compliance.|
 | Praveen  Kumar Chidipothu  |  Implementing/Importing the styling framework         |  Lightweight, responsive, and modern CSS framework.|
 | Teja   Reddy Dasari        |    Adding a button on the Sample website for accessing chatbot                                    |Chatbot button on the sample website through testing for seamless functionality, compatibility, and user-friendly access.|
