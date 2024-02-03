@@ -1,10 +1,10 @@
 <h4> What tasks from the previous iteration plan did not get completed?  Why did they not get completed?</h4> 
 The below mentioned are the tasks which are not completed from the previous iteration.<br>
-Adding a button on Sample website for accessing chatbot, Implementing/Importing the styling framework,Converting static web page to dynamic web page with RWD, To search for a better generative model, that process large input files.
-The delay in adding a chatbot access button on the sample website due to design iterations, integration challenges ,user experience refinements. <br>
+Adding a button on Sample website for accessing chatbot, Implementing/Importing the styling framework,Converting static web page to dynamic web page with RWD, To search for a better generative model, that process large input files.<br>
 Searching for a better generative model with different techniques that process large input files        <br>          
 Technical challenges cause delays in converting a static web page to a dynamic one with Responsive Web Design(RWD). <br>
 Styling framework implementation delays due to compatibility issues, configuration complexities. <br>
+The delay in adding a chatbot access button on the sample website due to design iterations, integration challenges ,user experience refinements. <br>
 
 
 <h4>Which tasks from the previous iteration plan will you move to this current plan? </h4>
