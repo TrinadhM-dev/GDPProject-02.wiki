@@ -20,3 +20,6 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/Iteration-Plan%E2%80%90Week%E
 
 **Click HERE**! for Iteration Plan (Week 5)<br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Iteration-Plan%E2%80%90Week%E2%80%905
+
+**Click HERE**! for Iteration Plan (Week 6)<br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Iteration-Plan-week-%E2%80%90-6
