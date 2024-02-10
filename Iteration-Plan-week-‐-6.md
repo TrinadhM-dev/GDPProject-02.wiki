@@ -2,7 +2,7 @@
 The below mentioned are the tasks which are not completed from the previous iteration. <br>
  User Feedback Collection, Working on responsive chatbot responses   <br>
 Optimizing Page Load Speed, Including huggingface api tokens into model<br>
-Implementation of UI for large models- streamlit,Working on responsive chatbot responses<br>
+Implementation of UI for large models- streamlit<br>
 Delay is due to Unexpected complexities in optimizing the page load speed.<br>
 Technical problems with the system designed for collecting user feedback.<br>
 
