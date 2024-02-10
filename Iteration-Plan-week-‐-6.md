@@ -6,6 +6,9 @@ Implementation of UI for large models- streamlit<br>
 Delay is due to Unexpected complexities in optimizing the page load speed.<br>
 Technical problems with the system designed for collecting user feedback.<br>
 
+<h4>Which tasks from the previous iteration plan will you move to this current plan? </h4>
+We are considering moving all tasks that were not completed in the previous plan to the current plan. Those are User Feedback Collection,Implementation of UI for large models- streamlit ,  Optimizing Page Load Speed, Implementing/Importing the styling framework.
+
 <h4>An assignment of tasks to each group member</h4>
 
 | Student                    | Task      |  Verification |
