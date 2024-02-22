@@ -30,7 +30,7 @@ Include here (at minimum) links to:
  By implementing efficient communication methods through a chatbot, we can provide quicker responses to students, reduce administrative workload, and enhance overall customer satisfaction. <br> <br>
 
 [Project Description](https://github.com/TrinadhM-dev/GDPProject-02/wiki/Project-Charter-(Iteration-1)) <br>
-[Functional Requirements](https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-1))
+[Functional Requirements](https://github.com/TrinadhM-dev/GDPProject-02/wiki/Functional-Requirements-List)
 
 #### To be tested
 
