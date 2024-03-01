@@ -1,1 +1,19 @@
-Iteration Plan week ‐ 9
+**What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**<br>
+
+
+**Which tasks from the previous iteration plan will you move to this current plan?**<br>
+
+
+**An assignment of tasks to each group member.**<br> 
+
+| Student                    | Task      |  Verification |
+|----------------------------|-----------|----------------------------------------------|
+| Hemanth Sai Kagitha        |  Working on speech recognition for user prompt         | Conduct tests with different speech inputs to ensure the chatbot accurately recognizes and responds to user prompts through speech.    |
+| Trinadh  Machanavazzala    | Building user interface for the chatbot                    | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
+| Manasa Akula               |  Handling errors in the query    | Introduce intentional errors in a sample query and confirm that the chatbot responds with meaningful error messages.   |
+| Mahesh   Kollipara         | Constructing better input file (data.txt)       | Verify that the updated input file (data.txt) provided by Mahesh is correctly formatted and doesn't cause any issues in the system.|
+| Praveen  Kumar Chidipothu  |  Working on feedback form         |  Test the feedback form to ensure it captures relevant information and provides a smooth submission process.|
+| Teja   Reddy Dasari        |    Working on unit testcases2                                   |Develop and execute unit test cases for the specific functionality, ensuring they pass successfully.|
+
+**A concrete plan for demonstrating that every task has been completed.**<br>
+To guarantee the successful execution of each task, we will develop a comprehensive checklist encompassing all project elements. Task-tracking tools will be seamlessly integrated to facilitate ongoing monitoring, offering real-time insights into the progress of each task. Scheduled regular updates and reviews will be instituted to assess the completion status of individual tasks. Finally, a thorough and comprehensive final review will be conducted to confirm the successful execution of all identified tasks, ensuring the overall success of the project.
