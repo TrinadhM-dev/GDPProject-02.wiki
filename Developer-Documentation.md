@@ -1,5 +1,5 @@
 ## Tools/Services
-Below mentioned are the tools and services used to develop the chatbot: <br>
+Below mentioned are the tools and services used to develop the Generative AI chatbot project: <br>
 * python      <br>
 * Google colab  <br>
 * Large Language Model(LLM's)       <br>
@@ -70,3 +70,15 @@ def wrap_text_preserve_newlines(text, width=110): <br>
 
 ## Directions to run the code for testing
 The <b>gen_ai()</b> is written to continuously send the user prompt to LLM and get the response. This function is imported into user interface code , which run in localhost.
+
+## How Developers Modify Code for the Generative AI Chatbot Project
+
+1. <b>Understanding the Objective:</b>To begin modifying the code for our Generative AI chatbot project, developers first grasp the project's objectives and requirements. This involves clarifying what the chatbot should accomplish and the specific functionalities it needs to offer.
+
+2. <b>Analyzing Existing Code:</b>Developers delve into the existing codebase of the Generative AI chatbot, meticulously examining its structure and components. They identify areas that require modification, such as refining the response generation mechanism or enhancing user interaction features.
+
+3. <b>Implementing Modifications:</b> Next, developers implement the necessary changes to the codebase. This could involve integrating new algorithms for response generation, optimizing the chatbot's conversational flow, or adding support for additional languages or platforms.
+
+4. <b>Testing and Validation:</b> Following the implementation of modifications, developers thoroughly test the chatbot to ensure its functionality and performance. This involves running various test scenarios to validate that the changes work as intended and do not introduce any unexpected issues.
+
+5. <b>Iterative Refinement:</b> The modification process is iterative, with developers continuously refining the code based on feedback and testing results. They collaborate with peers and stakeholders to fine-tune the chatbot's behavior and enhance its capabilities over time, ensuring that it delivers a seamless and engaging user experience.
