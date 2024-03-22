@@ -10,10 +10,10 @@ We will be doing speech recognition part, and unit test cases for the chatbot.
 | Student                    | Task      |  Verification |
 |----------------------------|-----------|----------------------------------------------|
 | Hemanth Sai Kagitha        |  Working on speech recognition for user prompt         | Conduct tests with different speech inputs to ensure the chatbot accurately recognizes and responds to user prompts through speech.    |
-| Trinadh  Machanavazzala    | Building user interface for the chatbot                    | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
-| Manasa Akula               |  Handling errors in the query    | Introduce intentional errors in a sample query and confirm that the chatbot responds with meaningful error messages.   |
+| Trinadh  Machanavazzala    | Working on additional features in UI            | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
+| Manasa Akula               |   Working on additional features in UI            | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
 | Mahesh   Kollipara         | Constructing better input file (data.txt)       | Verify that the updated input file (data.txt) provided by Mahesh is correctly formatted and doesn't cause any issues in the system.|
-| Praveen  Kumar Chidipothu  |  Working on feedback form         |  Test the feedback form to ensure it captures relevant information and provides a smooth submission process.|
+| Praveen  Kumar Chidipothu  |  Working on unit test cases      | Develop and execute unit test cases for the specific functionality, ensuring they pass successfully.|
 | Teja   Reddy Dasari        |    Working on unit testcases2                                   |Develop and execute unit test cases for the specific functionality, ensuring they pass successfully.|
 
 <h4>A concrete plan for demonstrating that every task has been completed.</h4>
