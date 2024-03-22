@@ -1,13 +1,9 @@
 <h4> What tasks from the previous iteration plan did not get completed?  Why did they not get completed?</h4> 
 The below mentioned are the tasks which were not completed from the previous iteration. <br>
-Constructing better input file (data.txt) <br>
-Working on unit testcases2 <br>
-Working on speech recognition for user prompt and feedback form <br>
-Delay is due to Technical issues in the implementation of the feedback storage mechanism.<br>
-Delay is due to extensive testing or debugging required to ensure the quality and reliability of the implemented solution.<br>
+Working on speech recognition for user prompt, and working on testcases for the chatbot.
 
 <h4>Which tasks from the previous iteration plan will you move to this current plan? </h4>
-We are considering moving all tasks that were not completed in the previous plan to the current plan. Those are Working on feedback form,Handling errors in the query,Building user interface for the chatbot ,Working on speech recognition for user prompt ,Constructing better input file (data.txt) , Working on unit testcases2. 
+We will be doing speech recognition part, and unit test cases for the chatbot.
 
 <h4>An assignment of tasks to each group member</h4>
 
