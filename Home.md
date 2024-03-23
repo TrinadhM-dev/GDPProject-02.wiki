@@ -9,6 +9,9 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/Meeting-Minutes <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Development <br>
 
 **Welcome to the GDP Project - II wiki** <br>
+**Click here for Client Meeting Minutes 2 that held 03/22/24<br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Client-Meeting-Minutes-2-(03-22-24)
+
 **Click HERE**! for Iteration Plan (Week 2)<br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Iteration-Plan-week-%E2%80%90-2
 
