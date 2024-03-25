@@ -29,6 +29,9 @@ For inquiries about admission requirements for the graduate programs, you can as
 
 If you have any feedback or suggestions regarding the chatbot or the provided information, you can submit your feedback by clicking on the "Feedback Form" button located in the sidebar. Fill out the feedback form with your name, email address, and feedback message, then click on the "Submit Feedback" button.
 
+<img width="255" alt="image" src="https://github.com/TrinadhM-dev/GDPProject-02/assets/123528403/17d0e226-1e06-458a-8a2a-211dc39e3616">
+
+
 7. **Exiting the Chatbot:**
 
 To exit the chatbot interface, simply close the web browser tab or navigate away from the chatbot page.
