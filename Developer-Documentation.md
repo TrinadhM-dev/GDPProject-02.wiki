@@ -71,6 +71,14 @@ def wrap_text_preserve_newlines(text, width=110): <br>
 ## Directions to run the code for testing
 The <b>gen_ai()</b> is written to continuously send the user prompt to LLM and get the response. This function is imported into user interface code , which run in localhost.
 
+  **Code**: <br>
+  def genai_engine(query):
+    # Run the chain with the query
+    response = chain.run(input_documents=docsResult, question=query)
+    return response
+
+  print(genai_engine(query))
+
 ## How Developers Modify Code for the Generative AI Chatbot Project
 
 1. <b>Understanding the Objective:</b>To begin modifying the code for our Generative AI chatbot project, developers first grasp the project's objectives and requirements. This involves clarifying what the chatbot should accomplish and the specific functionalities it needs to offer.
