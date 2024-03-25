@@ -1,7 +1,10 @@
 **Welcome to the user documentation for our chatbot! This guide will walk you through how to interact with the chatbot and accomplish various tasks.**
 1. Accessing the Chatbot:
 
-To access the chatbot, simply navigate to the provided URL in your web browser. The chatbot interface will be displayed, allowing you to start interacting with it.
+To access the chatbot, simply navigate to the provided URL in your web browser by running the streamlit run command. The chatbot interface will be displayed, allowing you to start interacting with it.
+
+<img width="960" alt="image" src="https://github.com/TrinadhM-dev/GDPProject-02/assets/123528403/6a50a075-d49c-41e8-ba44-ae3414694167">
+
 
 2. Interacting with the Chatbot:
 
