@@ -72,10 +72,10 @@ def wrap_text_preserve_newlines(text, width=110): <br>
 The <b>gen_ai()</b> is written to continuously send the user prompt to LLM and get the response. This function is imported into user interface code , which run in localhost.
 
   **Code**: <br>
-  def genai_engine(query):
-    # Run the chain with the query
-    response = chain.run(input_documents=docsResult, question=query)
-    return response
+  def genai_engine(query):<br>
+    # Run the chain with the query<br>
+    response = chain.run(input_documents=docsResult, question=query)<br>
+    return response<br>
 
   print(genai_engine(query))
 
