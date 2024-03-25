@@ -43,6 +43,9 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/Iteration-Plan-week-%E2%80%90
 **Click HERE**! for Test Plan <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Test-Plan
 
+**Click Here**! to access Deployment Documentation<br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Deployment-Documentation
+
 **Click Here**! to access User Documentation<br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/User-Documentation 
 
