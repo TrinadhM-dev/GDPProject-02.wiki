@@ -10,11 +10,14 @@ To access the chatbot, simply navigate to the provided URL in your web browser b
 
 Once the chatbot interface is loaded, you can start interacting with it by typing your message in the input field at the bottom of the screen. Press Enter or click on the send icon to submit your message to the chatbot.
 
+<img width="550" alt="image" src="https://github.com/TrinadhM-dev/GDPProject-02/assets/123528403/b8ff6916-677f-4e86-a8b7-da61dc8b7cea">
+
+
 3. **Asking Questions:**
 
 To ask questions about the graduate programs or any other information related to the educational institution, simply type your question in the chat input field and press Enter. The chatbot will process your question and provide a relevant response.
 
-4. **Getting Course Information:**
+4. **Getting related Information of the course:**
 
 If you want to inquire about specific courses offered by the institution, you can type in your query regarding the course name, course code, or any other related information. The chatbot will search its database and provide details about the course, including its description, prerequisites, and more.
 
