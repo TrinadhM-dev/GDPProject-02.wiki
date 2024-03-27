@@ -1,9 +1,8 @@
 <h4> What tasks from the previous iteration plan did not get completed?  Why did they not get completed?</h4> 
 The below mentioned are the tasks which were not completed from the previous iteration. <br>
-Working on speech recognition for user prompt, and working on testcases for the chatbot.
-
+Working on additional features, and unit testcases
 <h4>Which tasks from the previous iteration plan will you move to this current plan? </h4>
-We will be doing speech recognition part, and unit test cases for the chatbot.
+We will be doing unit test cases for the chatbot.
 
 <h4>An assignment of tasks to each group member</h4>
 
