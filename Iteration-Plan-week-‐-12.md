@@ -9,7 +9,7 @@ We will be doing speech recognition part, and unit test cases for the chatbot.
 
 | Student                    | Task      |  Verification |
 |----------------------------|-----------|----------------------------------------------|
-| Hemanth Sai Kagitha        |  Working on speech recognition for user prompt         | Conduct tests with different speech inputs to ensure the chatbot accurately recognizes and responds to user prompts through speech.    |
+| Hemanth Sai Kagitha        | Find out various LLMs for the chatbot      |  To compare response between the different LLMs  |
 | Trinadh  Machanavazzala    | Working on additional features in UI            | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
 | Manasa Akula               |   Working on additional features in UI            | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
 | Mahesh   Kollipara         | Constructing better input file (data.txt)       | Verify that the updated input file (data.txt) provided by Mahesh is correctly formatted and doesn't cause any issues in the system.|
