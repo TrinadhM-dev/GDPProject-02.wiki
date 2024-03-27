@@ -17,14 +17,14 @@ Organize the code into a Streamlit app file (usually named app.py) following Str
 Before deploying, run your Streamlit app locally to ensure it functions correctly. Use the following command in your terminal:<br>
  `streamlit run app.py`
 
-Choose a Deployment Platform:
-Decide where you want to deploy your Streamlit app. Options include cloud providers like AWS, Heroku, or Azure, or specialized hosting services like Streamlit Sharing.
+3. Choose a Deployment Platform:
+Decide where you want to deploy the Streamlit app. Options include cloud providers like AWS, Heroku, or Azure, or specialized hosting services like Streamlit Sharing.
 
-Prepare Deployment Configuration:
-Create any necessary configuration files for deployment, such as a requirements.txt file listing your app's dependencies. Ensure your configuration is compatible with your chosen deployment platform.
+4. Prepare Deployment Configuration:
+Create any necessary configuration files for deployment, such as a requirements.txt file listing the Chatbot app's dependencies. Ensure your configuration is compatible with your chosen deployment platform.
 
-Deploy Your App:
-Upload your codebase to the chosen deployment platform and follow the platform-specific instructions for deploying a Streamlit app. This may involve configuring settings, setting up environment variables, or specifying startup commands.
+5. Deploy the Chatbot:
+Upload the codebase to the chosen deployment platform and follow the platform-specific instructions for deploying the chaatbot. This may involve configuring settings, setting up environment variables, or specifying startup commands.
 
-Monitor and Maintain:
-Once deployed, monitor your Streamlit app's performance and address any issues that arise. Stay proactive in maintaining your app by updating it with new features or bug fixes as needed.
+6. Monitor and Maintain:
+Once deployed, monitor Chatbot's performance and address any issues that arise. Stay proactive in maintaining your app by updating it with new features or bug fixes as needed.
