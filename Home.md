@@ -53,3 +53,6 @@ https://github.com/TrinadhM-dev/GDPProject-02/wiki/User-Documentation
 
 **Click HERE**! for Developer Documentation <br>
 https://github.com/TrinadhM-dev/GDPProject-02/wiki/Developer-Documentation
+
+**Click HERE**! for Burndown-Checklist <br>
+https://github.com/TrinadhM-dev/GDPProject-02/wiki/Burndown-Checklist
