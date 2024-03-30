@@ -10,7 +10,7 @@ We will be doing unit test cases for the chatbot.
 |----------------------------|-----------|----------------------------------------------|
 | Hemanth Sai Kagitha        | Find out various LLMs for the chatbot      |  To compare response between the different LLMs  |
 | Trinadh  Machanavazzala    | Working on additional features in UI            | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
-| Manasa Akula               |   Working on additional features in UI            | Test the chatbot's user interface to ensure it is visually appealing, user-friendly, and provides a seamless interaction experience. |
+| Manasa Akula               |  Adding more data in the data file            | Chabot will be able to answer the all type of queries.   |
 | Mahesh   Kollipara         | Constructing better input file (data.txt)       | Verify that the updated input file (data.txt) provided by Mahesh is correctly formatted and doesn't cause any issues in the system.|
 | Praveen  Kumar Chidipothu  |  Working on unit test cases      | Develop and execute unit test cases for the specific functionality, ensuring they pass successfully.|
 | Teja   Reddy Dasari        |    Trying Different Format of data.txt file       |Currently using key-value pairs, may be will use Json format and check for efficiency.|
