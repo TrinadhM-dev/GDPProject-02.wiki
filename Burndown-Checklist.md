@@ -15,6 +15,7 @@ https://github.com/TrinadhM-dev/GDPProject-02/commit/bcdf59615c60539bfea3f704ccf
 
 ## Completed(Has tests but needs more tests or fixes) 
 **Functional Requirement8:** The chatbot must retrieve information from databases, APIs, or external sources as needed to provide answers and services. <br>
+**Functional Requirement9:** The chatbot must store chat history. We are still working on this requirement. <br>
 
 ## Completed(Untestable)
 We don't have any untestable functional requirements.  <br>
@@ -23,4 +24,4 @@ We don't have any untestable functional requirements.  <br>
 We don't have any untested functional requirements. <br>
 
 ## Uncompleted
-**Functional Requirement9:** The chatbot must store chat history. We are still working on this requirement. <br>
+None
