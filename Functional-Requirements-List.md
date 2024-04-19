@@ -1,6 +1,6 @@
 <h3>Functional Requirements List (Iteration 1) </h3>
 <h4> 1. Natural Language Understanding </h4>
-The chatbot should be able to understand and make sense of how users naturally talk or write, whether they're typing messages.
+The chatbot should be able to understand and make sense when users type their messages.
 <h4> 2. User Input Handling </h4>
 The chatbot must process and handle user queries, requests, and commands effectively.
 <h4> 3. Response Generation </h4>
